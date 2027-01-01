@@ -1,0 +1,3 @@
+# 은담채.com → https://eundamchae.com/ 리다이렉트 전용 (오픈 전 비공개)
+User-agent: *
+Disallow: /
